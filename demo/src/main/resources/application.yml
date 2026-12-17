@@ -1,0 +1,5 @@
+spring:
+    application:
+        name: dev-ops-s16-ex01-env-log-level
+    profiles:
+        active: dev
